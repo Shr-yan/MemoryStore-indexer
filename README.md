@@ -24,7 +24,7 @@ Prototype for **Round 2 (AI Workflows & Agentic Retrieval)** for MemoryStore. It
    ```powershell
    uvicorn app:app --host 127.0.0.1 --port 8000 --reload
 
-4. Ingest corpus_25.json, run the 20-query evaluation, and open http://127.0.0.1:8000/:
+4. Ingest corpus_25.json, run the 20-query evaluation:
    ```powershell
    Invoke-RestMethod -Uri [http://127.0.0.1:8000/ingest](http://127.0.0.1:8000/ingest) -Method Post -ContentType "application/json" -Body '{"input_path":"corpus_25.json"}'
    python eval_retrieval.py
