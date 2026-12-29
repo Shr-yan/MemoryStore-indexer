@@ -15,3 +15,16 @@ Prototype for **Round 2 (AI Workflows & Agentic Retrieval)** for MemoryStore. It
    python -m venv .venv
    .\.venv\Scripts\Activate.ps1
    pip install -r requirements.txt
+
+2. Generate the benchmark fixtures:
+   ```powershell
+   python generate_corpus.py
+   
+3. Start the API server:
+   ```powershell
+   uvicorn app:app --host 127.0.0.1 --port 8000 --reload
+
+4. Ingest corpus_25.json, run the 20-query evaluation, and open http://127.0.0.1:8000/:
+   ```powershell
+   Invoke-RestMethod -Uri [http://127.0.0.1:8000/ingest](http://127.0.0.1:8000/ingest) -Method Post -ContentType "application/json" -Body '{"input_path":"corpus_25.json"}'
+   python eval_retrieval.py
