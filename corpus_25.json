@@ -1,0 +1,152 @@
+[
+  {
+    "video_id": "vid_01",
+    "title": "NumPy vectorization in 60s",
+    "url": "https://example.com/shorts/vid_01",
+    "transcript": "Replace nested Python loops with vectorized NumPy ufuncs and benchmark with timeit. Practical short-form walkthrough for python workflows."
+  },
+  {
+    "video_id": "vid_02",
+    "title": "FastAPI JWT middleware in 60s",
+    "url": "https://example.com/shorts/vid_02",
+    "transcript": "Validate bearer tokens with HTTPBearer dependencies and return 401 on invalid claims. Practical short-form walkthrough for backend workflows."
+  },
+  {
+    "video_id": "vid_03",
+    "title": "Docker multi-stage builds in 60s",
+    "url": "https://example.com/shorts/vid_03",
+    "transcript": "Compile in a slim builder stage and copy only the venv into a minimal runtime image. Practical short-form walkthrough for devops workflows."
+  },
+  {
+    "video_id": "vid_04",
+    "title": "Cross-validation splits in 60s",
+    "url": "https://example.com/shorts/vid_04",
+    "transcript": "Use StratifiedKFold for imbalanced labels to prevent data leakage during model selection. Practical short-form walkthrough for ml workflows."
+  },
+  {
+    "video_id": "vid_05",
+    "title": "Chunking transcripts in 60s",
+    "url": "https://example.com/shorts/vid_05",
+    "transcript": "Split long transcripts with overlap so semantic embeddings preserve sentence boundaries. Practical short-form walkthrough for nlp workflows."
+  },
+  {
+    "video_id": "vid_06",
+    "title": "Tool-calling retries in 60s",
+    "url": "https://example.com/shorts/vid_06",
+    "transcript": "Wrap LLM JSON calls with Pydantic validation and exponential backoff on 429 errors. Practical short-form walkthrough for agents workflows."
+  },
+  {
+    "video_id": "vid_07",
+    "title": "Composite B-tree indexes in 60s",
+    "url": "https://example.com/shorts/vid_07",
+    "transcript": "Order index columns by equality filters first, then range predicates to cut scan cost. Practical short-form walkthrough for sql workflows."
+  },
+  {
+    "video_id": "vid_08",
+    "title": "Hybrid BM25 + dense search in 60s",
+    "url": "https://example.com/shorts/vid_08",
+    "transcript": "Combine lexical keyword hits with cosine similarity and rerank the top candidates. Practical short-form walkthrough for rag workflows."
+  },
+  {
+    "video_id": "vid_09",
+    "title": "Debounced search input in 60s",
+    "url": "https://example.com/shorts/vid_09",
+    "transcript": "Delay API search calls by 250ms and cancel stale requests with AbortController. Practical short-form walkthrough for frontend workflows."
+  },
+  {
+    "video_id": "vid_10",
+    "title": "Structured latency logs in 60s",
+    "url": "https://example.com/shorts/vid_10",
+    "transcript": "Record p50/p95/p99 timings and token counts per stage to isolate cold starts. Practical short-form walkthrough for observability workflows."
+  },
+  {
+    "video_id": "vid_11",
+    "title": "Interactive rebase cleanup in 60s",
+    "url": "https://example.com/shorts/vid_11",
+    "transcript": "Squash WIP commits before opening a PR so reviewers can read the diff cleanly. Practical short-form walkthrough for git workflows."
+  },
+  {
+    "video_id": "vid_12",
+    "title": "Secrets hygiene in CI in 60s",
+    "url": "https://example.com/shorts/vid_12",
+    "transcript": "Store API keys in environment variables and block commits containing token prefixes. Practical short-form walkthrough for security workflows."
+  },
+  {
+    "video_id": "vid_13",
+    "title": "FastAPI background tasks in 60s",
+    "url": "https://example.com/shorts/vid_13",
+    "transcript": "Offload non-blocking indexing jobs without stalling user-facing HTTP responses. Practical short-form walkthrough for async workflows."
+  },
+  {
+    "video_id": "vid_14",
+    "title": "Hit@K and MRR checks in 60s",
+    "url": "https://example.com/shorts/vid_14",
+    "transcript": "Track whether expected documents appear in top-3 results across regression queries. Practical short-form walkthrough for eval workflows."
+  },
+  {
+    "video_id": "vid_15",
+    "title": "Schema drift checks in 60s",
+    "url": "https://example.com/shorts/vid_15",
+    "transcript": "Validate incoming JSON payloads at ingestion boundaries before writing to disk. Practical short-form walkthrough for data workflows."
+  },
+  {
+    "video_id": "vid_16",
+    "title": "Embedding memoization in 60s",
+    "url": "https://example.com/shorts/vid_16",
+    "transcript": "Hash normalized text to skip recomputing vectors for unchanged transcripts. Practical short-form walkthrough for caching workflows."
+  },
+  {
+    "video_id": "vid_17",
+    "title": "Deterministic JSON prompts in 60s",
+    "url": "https://example.com/shorts/vid_17",
+    "transcript": "Use low temperature and explicit field definitions to reduce malformed outputs. Practical short-form walkthrough for prompts workflows."
+  },
+  {
+    "video_id": "vid_18",
+    "title": "Golden fixture datasets in 60s",
+    "url": "https://example.com/shorts/vid_18",
+    "transcript": "Keep small reproducible transcript fixtures for fast CI smoke verification. Practical short-form walkthrough for testing workflows."
+  },
+  {
+    "video_id": "vid_19",
+    "title": "Idempotent ingest keys in 60s",
+    "url": "https://example.com/shorts/vid_19",
+    "transcript": "Deduplicate records by video_id so retries never corrupt the vector index. Practical short-form walkthrough for api workflows."
+  },
+  {
+    "video_id": "vid_20",
+    "title": "FP16 vs FP32 vectors in 60s",
+    "url": "https://example.com/shorts/vid_20",
+    "transcript": "Quantize stored embeddings to reduce memory footprint with minimal recall loss. Practical short-form walkthrough for perf workflows."
+  },
+  {
+    "video_id": "vid_21",
+    "title": "Metadata pre-filtering in 60s",
+    "url": "https://example.com/shorts/vid_21",
+    "transcript": "Filter by category or creator before vector scoring to narrow candidate sets. Practical short-form walkthrough for search workflows."
+  },
+  {
+    "video_id": "vid_22",
+    "title": "Whisper chunking basics in 60s",
+    "url": "https://example.com/shorts/vid_22",
+    "transcript": "Normalize audio loudness and split long clips before speech-to-text passes. Practical short-form walkthrough for audio workflows."
+  },
+  {
+    "video_id": "vid_23",
+    "title": "Context window budgeting in 60s",
+    "url": "https://example.com/shorts/vid_23",
+    "transcript": "Truncate noisy filler captions while preserving titles and timestamps. Practical short-form walkthrough for llm workflows."
+  },
+  {
+    "video_id": "vid_24",
+    "title": "Healthcheck endpoints in 60s",
+    "url": "https://example.com/shorts/vid_24",
+    "transcript": "Expose lightweight /health routes for container readiness and uptime probes. Practical short-form walkthrough for deploy workflows."
+  },
+  {
+    "video_id": "vid_25",
+    "title": "Smart video collections in 60s",
+    "url": "https://example.com/shorts/vid_25",
+    "transcript": "Group saved clips into actionable checklists based on extracted action items. Practical short-form walkthrough for product workflows."
+  }
+]

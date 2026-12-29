@@ -1,0 +1,82 @@
+[
+  {
+    "query": "numpy vectorization python",
+    "expected_id": "vid_01"
+  },
+  {
+    "query": "fastapi jwt middleware backend",
+    "expected_id": "vid_02"
+  },
+  {
+    "query": "docker multi-stage builds devops",
+    "expected_id": "vid_03"
+  },
+  {
+    "query": "cross-validation splits ml",
+    "expected_id": "vid_04"
+  },
+  {
+    "query": "chunking transcripts nlp",
+    "expected_id": "vid_05"
+  },
+  {
+    "query": "tool-calling retries agents",
+    "expected_id": "vid_06"
+  },
+  {
+    "query": "composite b-tree indexes sql",
+    "expected_id": "vid_07"
+  },
+  {
+    "query": "hybrid bm25 + dense search rag",
+    "expected_id": "vid_08"
+  },
+  {
+    "query": "debounced search input frontend",
+    "expected_id": "vid_09"
+  },
+  {
+    "query": "structured latency logs observability",
+    "expected_id": "vid_10"
+  },
+  {
+    "query": "interactive rebase cleanup git",
+    "expected_id": "vid_11"
+  },
+  {
+    "query": "secrets hygiene in ci security",
+    "expected_id": "vid_12"
+  },
+  {
+    "query": "fastapi background tasks async",
+    "expected_id": "vid_13"
+  },
+  {
+    "query": "hit@k and mrr checks eval",
+    "expected_id": "vid_14"
+  },
+  {
+    "query": "schema drift checks data",
+    "expected_id": "vid_15"
+  },
+  {
+    "query": "embedding memoization caching",
+    "expected_id": "vid_16"
+  },
+  {
+    "query": "deterministic json prompts prompts",
+    "expected_id": "vid_17"
+  },
+  {
+    "query": "golden fixture datasets testing",
+    "expected_id": "vid_18"
+  },
+  {
+    "query": "idempotent ingest keys api",
+    "expected_id": "vid_19"
+  },
+  {
+    "query": "fp16 vs fp32 vectors perf",
+    "expected_id": "vid_20"
+  }
+]

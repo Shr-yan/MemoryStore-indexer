@@ -15,6 +15,19 @@ LLM_MODEL = "openai/gpt-oss-20b"  # Check Groq console free-tier list if rotated
 
 _embedder = None
 
+import time
+
+def call_with_retry(fn, max_retries: int = 4):
+    for attempt in range(max_retries):
+        try:
+            return fn()
+        except Exception as exc:
+            msg = str(exc).lower()
+            if ("429" in msg or "rate limit" in msg) and attempt < max_retries - 1:
+                time.sleep(2 ** (attempt + 1))
+                continue
+            raise
+
 
 def get_embedder() -> SentenceTransformer:
     global _embedder
@@ -26,9 +39,9 @@ def get_embedder() -> SentenceTransformer:
 class VideoExtraction(BaseModel):
     summary: str = Field(..., description="1-2 sentence concise summary")
     category: str = Field(..., description="Primary domain tag e.g. python, backend, ml, devops")
-    tags: List[str] = Field(default_factory=list, max_length=6)
-    action_items: List[str] = Field(default_factory=list, max_length=5)
-    key_entities: List[str] = Field(default_factory=list, max_length=6)
+    tags: List[str] = Field(default_factory=list)
+    action_items: List[str] = Field(default_factory=list)
+    key_entities: List[str] = Field(default_factory=list)
 
 
 def extract_metadata(client: Groq, item: dict) -> tuple[VideoExtraction, dict]:
@@ -52,6 +65,9 @@ def extract_metadata(client: Groq, item: dict) -> tuple[VideoExtraction, dict]:
     elapsed_ms = (time.perf_counter() - t0) * 1000
     raw = resp.choices[0].message.content or "{}"
     parsed = VideoExtraction.model_validate_json(raw)
+    parsed.tags = list(dict.fromkeys(t.strip() for t in parsed.tags if t.strip()))[:6]
+    parsed.action_items = list(dict.fromkeys(a.strip() for a in parsed.action_items if a.strip()))[:5]
+    parsed.key_entities = list(dict.fromkeys(e.strip() for e in parsed.key_entities if e.strip()))[:6]
     usage = resp.usage
     metrics = {
         "extract_latency_ms": round(elapsed_ms, 2),
