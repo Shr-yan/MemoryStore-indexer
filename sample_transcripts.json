@@ -1,0 +1,20 @@
+[
+  {
+    "video_id": "vid_01",
+    "title": "Speed up Python loops with NumPy",
+    "url": "https://example.com/shorts/vid_01",
+    "transcript": "Stop writing nested Python for loops over arrays. Vectorize with NumPy ufuncs, preallocate output buffers, and benchmark with timeit. You can easily get a 20x speedup."
+  },
+  {
+    "video_id": "vid_02",
+    "title": "FastAPI auth middleware in 60 seconds",
+    "url": "https://example.com/shorts/vid_02",
+    "transcript": "Use HTTPBearer and a dependency function to verify JWT tokens before hitting route handlers. Keep secret keys in environment variables and return 401 on invalid claims."
+  },
+  {
+    "video_id": "vid_03",
+    "title": "Docker multi-stage builds for Python",
+    "url": "https://example.com/shorts/vid_03",
+    "transcript": "Build wheels in a slim builder stage, then copy only the virtual environment into a distroless or python-slim runtime image to cut image size by over half."
+  }
+]
